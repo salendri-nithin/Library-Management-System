@@ -1,0 +1,34 @@
+.bg-container {
+    background-image: url("https://assets.ccbp.in/frontend/dynamic-webapps/library-management-bg.png");
+    height: 40vh;
+    background-size: cover;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.heading {
+    color: white;
+    font-family: Roboto;
+}
+
+.search-container {
+    margin-top: 20px;
+}
+
+.results-container {
+    padding: 20px;
+}
+
+.book-item {
+    text-align: center;
+    margin: 10px;
+}
+
+.book-img {
+    width: 150px;
+}
+
+.author {
+    color: #323f4b;
+    font-family: Roboto;
+}
